@@ -12,27 +12,21 @@ export default function SkillsSection({ locale }: SkillsSectionProps) {
   return (
     <div id="skills">
       <h2 className="text-3xl font-bold mb-8">{locale.skills.title}</h2>
-      <div className="hidden lg:block">
-        <Tabs defaultValue="ai" className="w-full">
-          <TabsList className="flex gap-2 py-2 whitespace-nowrap">
-            {Object.entries(locale.skills.categories).map(([key, cat]: [string, any]) => (
-              <TabsTrigger key={key} value={key}>
-                {cat.label}
-              </TabsTrigger>
-            ))}
-          </TabsList>
-          {Object.entries(locale.skills.categories).map(([key, cat]: [string, any]) => (
-            <TabsContent key={key} value={key} className="space-y-4">
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {cat.skills.map((skill: string, i: number) => (
-                  <Card key={i} className="flex items-center justify-center p-4 h-24">
-                    <span className="font-medium text-center">{skill}</span>
-                  </Card>
-                ))}
-              </div>
-            </TabsContent>
-          ))}
-        </Tabs>
+      <div className="hidden lg:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {Object.entries(locale.skills.categories).map(([key, cat]: [string, any]) => (
+          <Card key={key} className="p-6 h-full border-none shadow-none bg-transparent">
+            <h3 className="text-xl font-bold mb-4 flex items-center gap-2">
+              {cat.label}
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {cat.skills.map((skill: string, i: number) => (
+                <Badge key={i} variant="secondary" className="px-3 py-1 text-sm">
+                  {skill}
+                </Badge>
+              ))}
+            </div>
+          </Card>
+        ))}
       </div>
       <div className="lg:hidden space-y-6">
         {Object.entries(locale.skills.categories).map(([key, cat]: [string, any]) => (

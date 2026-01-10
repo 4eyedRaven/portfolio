@@ -14,11 +14,11 @@ export default function ProjectsSection({ locale }: ProjectsSectionProps) {
   return (
     <div id="projects">
       <h2 className="text-3xl font-bold mb-8">{locale.projects.title}</h2>
-      <div className="grid md:grid-cols-2 gap-8">
+      <div className="space-y-12">
         {locale.projects.projectsList.map((project: any, idx: number) => {
           if (project.subProjects) {
             return (
-              <Card key={idx} className="flex flex-col h-full md:col-span-2">
+              <Card key={idx} className="flex flex-col h-full">
                 <CardHeader>
                   <CardTitle>{project.title}</CardTitle>
                   <CardDescription>{project.description}</CardDescription>
@@ -42,7 +42,7 @@ export default function ProjectsSection({ locale }: ProjectsSectionProps) {
                               alt={sub.imageAlt}
                               width={400}
                               height={225}
-                              className="rounded"
+                              className="rounded w-full object-cover"
                             />
                           ) : null}
                         </div>
@@ -70,34 +70,45 @@ export default function ProjectsSection({ locale }: ProjectsSectionProps) {
             );
           } else {
             return (
-              <Card key={idx} className="flex flex-col h-full">
-                <CardHeader>
-                  <div className="mb-4">
+              <Card key={idx} className="overflow-hidden">
+                <div className="flex flex-col md:flex-row">
+                  <div className="md:w-1/2 relative min-h-[300px] md:min-h-full">
                     <Image
                       src={project.imageUrl}
                       alt={project.imageAlt}
-                      width={400}
-                      height={225}
-                      className="rounded"
+                      fill
+                      className="object-cover"
                     />
                   </div>
-                  <CardTitle>{project.title}</CardTitle>
-                  <CardDescription>{project.category}</CardDescription>
-                </CardHeader>
-                <CardContent className="flex-1">
-                  <p className="mb-4">{project.description}</p>
-                  <Button variant="outline" asChild>
-                    <Link
-                      href={
-                        project.title === "Random Roster"
-                          ? "https://randomroster.com"
-                          : "https://www.youtube.com/@Joshmakes"
-                      }
-                    >
-                      {project.buttonText}
-                    </Link>
-                  </Button>
-                </CardContent>
+                  <div className="md:w-1/2 flex flex-col justify-center p-6 md:p-8">
+                    <div className="space-y-2 mb-4">
+                      <h3 className="text-2xl font-semibold tracking-tight">
+                        {project.title}
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        {project.category}
+                      </p>
+                    </div>
+                    <p className="mb-6 text-muted-foreground leading-relaxed">
+                      {project.description}
+                    </p>
+                    <div>
+                      <Button variant="outline" asChild>
+                        <Link
+                          href={
+                            project.title === "Random Roster"
+                              ? "https://randomroster.com"
+                              : "https://www.youtube.com/@Joshmakes"
+                          }
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {project.buttonText}
+                        </Link>
+                      </Button>
+                    </div>
+                  </div>
+                </div>
               </Card>
             );
           }
