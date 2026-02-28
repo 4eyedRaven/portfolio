@@ -27,8 +27,8 @@ yarn-error.log*
 next-env.d.ts
 
 package-lock.json
-la.txt
 
 # ai-coders
 CLAUDE.md
 GEMINI.md
+PRPs/

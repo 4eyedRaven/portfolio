@@ -3,40 +3,121 @@
     "title": "Josh Loughran",
     "nav": {
       "about": "Acerca de",
-      "background": "Trayectoria",
-      "capabilities": "Capacidades",
+      "background": "Experiencia",
+      "work": "Trabajo",
       "volunteer": "Voluntariado",
       "contact": "Contacto"
     }
   },
   "background": {
-    "title": "Trayectoria Profesional",
-    "subtitle": "Experiencia y educación que han forjado mi expertise en diseño UX e ingeniería de software"
-  },
-  "capabilities": {
-    "title": "Habilidades y Proyectos",
-    "subtitle": "Capacidades técnicas y aplicaciones reales que demuestran mis habilidades de desarrollo"
+    "title": "Experiencia y Educación",
+    "subtitle": "El historial detrás del trabajo"
   },
   "hero": {
-    "title": "Experto Senior en UX y Ingeniero de Software",
-    "subtitle": "Integrando IA, modelos de lenguaje y diseño centrado en el usuario en soluciones de ingeniería intuitivas",
+    "title": "Ingeniero de Producto IA",
+    "accentWord": "IA",
+    "subtitle": "Diseño y desarrollo IA en la que los ingenieros confían, desde la suite de IA de Designcenter NX hasta los flujos de trabajo de enrutamiento marino utilizados por grandes astilleros.",
+    "body": "He contribuido a cada versión principal de Designcenter NX desde NX 9, liderando UX, requisitos de producto y privacidad para Command Prediction, Selection Prediction y NX Design Copilot.",
     "badges": {
-      "ai": "IA & Aprendizaje Automático",
-      "ux": "Diseño UX",
-      "web": "Desarrollo Web",
-      "software": "Ingeniería de Software"
+      "ai": "Ingeniería de Producto IA",
+      "domain": "Dominio Naval e Industrial",
+      "ux": "UX y Diseño de Interacción",
+      "stack": "Prototipado Full-Stack"
     },
     "buttons": {
-      "contact": "Contáctame",
-      "experience": "Ver experiencia"
+      "work": "Ver mi trabajo",
+      "contact": "Contactar"
     },
     "imageAlt": "Josh Loughran"
   },
+  "work": {
+    "title": "Work",
+    "subtitle": "What I've built and the domains I know deeply",
+    "featured": [
+      {
+        "id": "nx-ai-suite",
+        "title": "Designcenter NX AI Suite",
+        "subtitle": "Siemens Digital Industries Software · 2018–Present",
+        "description": "I led UX, product requirements, and privacy vision for the AI capabilities inside Designcenter NX - the CAD platform used by hundreds of thousands of engineers worldwide. Three shipped, production features across every NX release since NX 9.",
+        "subFeatures": [
+          {
+            "title": "NX Design Copilot",
+            "description": "Panel-based AI assistant inside Designcenter NX. I own end-to-end UX, author requirements, and define the privacy model. Accelerates learning, navigation, and best-practice access for engineers."
+          },
+          {
+            "title": "Command Prediction",
+            "description": "Surfaces next-best commands from user behavior, reducing click paths and cognitive load. I've overseen all enhancements since inception with a small, fast team (myself + one developer)."
+          },
+          {
+            "title": "Selection Prediction",
+            "description": "AI and shape recognition to speed repetitive selection across modeling operations. Contributed from concept to delivery; focused on multi-command selection use cases."
+          }
+        ],
+        "tags": [
+          "Designcenter NX",
+          "AI/LLM",
+          "UX Design",
+          "Privacy by Design",
+          "Product Requirements"
+        ],
+        "videoId": "lk5VmsjtOns",
+        "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg",
+        "imageAlt": "NX Design Copilot"
+      },
+      {
+        "id": "marine-routing",
+        "title": "Marine Routing & Shipbuilder Collaboration",
+        "subtitle": "Siemens Digital Industries Software · Domain Expertise",
+        "description": "I'm a subject-matter expert in marine routing workflows - the electrical and mechanical routing systems that define how ships are designed and built. I've engaged directly with major shipbuilders evaluating Siemens' marine product direction, translating deep domain knowledge into product requirements and UX decisions.",
+        "tags": [
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "Enterprise Collaboration",
+          "Domain Expertise"
+        ]
+      }
+    ],
+    "supporting": [
+      {
+        "id": "llm-qa",
+        "title": "LLM Editorial QA Pipeline",
+        "subtitle": "Internal Tool · Siemens",
+        "description": "Automated pipeline that validates user-facing strings and copy in Designcenter NX using LLMs - improving clarity, consistency, and catching issues before release. Reduced manual review overhead significantly.",
+        "tags": [
+          "LLM",
+          "Python",
+          "Internal Tooling"
+        ]
+      },
+      {
+        "id": "random-roster",
+        "title": "RandomRoster.com",
+        "subtitle": "Side Project · React / Node / Supabase / Vercel",
+        "description": "A lightweight web app for educators to randomly group students and manage class rotations. Built for my wife's classroom. Works well and has saved her dozens of hours.",
+        "tags": [
+          "React",
+          "Node",
+          "Supabase",
+          "Vercel"
+        ],
+        "link": "https://randomroster.com",
+        "linkText": "Visit RandomRoster",
+        "imageUrl": "/student-grouping-app-thumbnail.jpg",
+        "imageAlt": "RandomRoster app"
+      }
+    ],
+    "airplane": {
+      "title": "I Built Half an Airplane",
+      "description": "For a few years I was building a Hummel Ultracruiser - a Part 103 ultralight aircraft. Got about 50% done before selling the project. Not every build ships. The instinct to build things from scratch runs deep.",
+      "imageAlt": "Hummel Ultracruiser build",
+      "imageUrl": "/hummel-ultracruiser-thumbnail.jpg"
+    }
+  },
   "contactInfo": {
-    "location": "Cincinnati, OH 45245",
+    "location": "Cincinnati, OH · Remote",
     "email": "ContactJoshLoughran@gmail.com",
-    "phone": "(513) 400-5903",
-    "linkedin": "linkedin.com/in/josh-loughran/"
+    "linkedin": "linkedin.com/in/josh-loughran/",
+    "github": "github.com/4eyedRaven"
   },
   "experience": {
     "title": "Experiencia Profesional",
@@ -106,83 +187,62 @@
     "title": "Habilidades Técnicas",
     "categories": {
       "ai": {
-        "label": "IA & ML",
-        "skills": ["AWS Bedrock", "Azure OpenAI", "Claude Code", "Transformers", "CrewAI", "Prompt Design"]
-      },
-      "web": {
-        "label": "Desarrollo Web",
-        "skills": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js"]
-      },
-      "programming": {
-        "label": "Programación",
-        "skills": ["Python", "C++", "MATLAB", "Visual Basic"]
-      },
-      "databases": {
-        "label": "Bases de Datos",
-        "skills": ["SQL", "MongoDB", "Chroma", "OpenSearch", "FAISS"]
-      },
-      "cloud": {
-        "label": "Cloud & DevOps",
-        "skills": ["AWS S3", "Docker", "Git", "CI/CD"]
-      },
-      "cad": {
-        "label": "CAD & Simulación",
-        "skills": ["Siemens NX", "Solidworks", "ANSYS", "CATIA", "AutoCAD"]
+        "label": "IA y LLMs",
+        "skills": [
+          "Azure OpenAI",
+          "AWS Bedrock",
+          "Claude Code",
+          "Archon",
+          "ChromaDB",
+          "RAG",
+          "Prompt Design"
+        ]
       },
       "ux": {
-        "label": "Herramientas UI/UX",
-        "skills": ["Figma", "Sketch", "Illustrator", "Lunacy"]
+        "label": "Diseño y UX",
+        "skills": [
+          "Figma",
+          "Interaction Design",
+          "Usability Testing",
+          "Privacy-by-Design",
+          "Sketch",
+          "Lunacy"
+        ]
+      },
+      "dev": {
+        "label": "Ingeniería y Desarrollo",
+        "skills": [
+          "Python",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "Supabase",
+          "Vercel",
+          "Docker",
+          "Git"
+        ]
+      },
+      "domain": {
+        "label": "Experiencia en Dominio",
+        "skills": [
+          "Designcenter NX",
+          "Teamcenter",
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "C++"
+        ]
       }
     }
   },
-  "projects": {
-    "title": "Proyectos y Contribuciones",
-    "projectsList": [
-      {
-        "title": "Random Roster",
-        "description": "Desarrolló una aplicación web utilizando React y Node.js, permitiendo a los educadores gestionar clases y generar listas aleatorias equilibradas de estudiantes.",
-        "category": "Aplicación Web",
-        "buttonText": "Visitar Random Roster",
-        "imageAlt": "Random Roster",
-        "imageUrl": "/student-grouping-app-thumbnail.jpg"
-      },
-      {
-        "title": "Contribuciones en Siemens NX",
-        "description": "Proyectos Profesionales",
-        "subProjects": [
-          {
-            "title": "Seleccionar Caras y Bordes Similares",
-            "description": "Utiliza el reconocimiento de geometría de NX para encontrar y agrupar rápidamente caras o bordes con propiedades similares (por ejemplo, planas, cilíndricas), ahorrando tiempo en tareas repetitivas de selección.",
-            "linkText": "Leer más en el blog NX Tips & Tricks",
-            "imageAlt": "Seleccionar Caras y Bordes Similares",
-            "imageUrl": "/nx-select-similar-faces-thumbnail.png"
-          },
-          {
-            "title": "Seleccionar Componentes Similares",
-            "description": "Utiliza las herramientas de selección de NX para agrupar automáticamente componentes similares en grandes ensamblajes para una edición eficiente.",
-            "imageAlt": "Seleccionar Componentes Similares",
-            "videoId": "1ka_uD8LM80",
-            "thumbnailUrl": "https://img.youtube.com/vi/1ka_uD8LM80/hqdefault.jpg"
-          },
-          {
-            "title": "NX X Copilot Chat",
-            "description": "Experimenta asistencia de diseño impulsada por IA con análisis en tiempo real y ayuda contextual directamente dentro de NX.",
-            "imageAlt": "NX X Copilot Chat",
-            "videoId": "lk5VmsjtOns",
-            "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg"
-          }
-        ]
-      }
-    ]
-  },
   "volunteer": {
-    "title": "Voluntariado y Liderazgo",
+    "title": "Voluntariado y Comunidad",
     "roles": [
       {
         "title": "Embajador STEM",
         "organization": "Siemens",
         "description": "Gestionó programas y tecnologías de divulgación STEM.",
-        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg"
+        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg",
+        "linkText": ""
       },
       {
         "title": "Cofundador, Protectores Faciales Impresos en 3D",
@@ -196,33 +256,21 @@
         "title": "Ingeniero",
         "organization": "Engineers Without Borders",
         "description": "Diseñó sistemas de distribución de agua para una comunidad en Tanzania.",
-        "imageUrl": "/ewb-logo.svg"
+        "imageUrl": "/ewb-logo.svg",
+        "linkText": ""
       }
-    ]
+    ],
+    "tagline": "La ingeniería no es solo un trabajo. Es una responsabilidad."
   },
   "contact": {
-    "title": "Ponte en Contacto",
-    "contactInfoTitle": "Información de Contacto",
-    "downloadResumeTitle": "Descarga Mi Currículum",
+    "title": "Ponerse en contacto",
+    "tagline": "¿Quieres trabajar juntos o simplemente hablar del tema? Siempre estoy abierto a conversaciones interesantes.",
     "contactDetails": {
       "email": "ContactJoshLoughran@gmail.com",
-      "phone": "(513) 400-5903",
       "linkedin": "linkedin.com/in/josh-loughran/",
-      "github": "github.com/4eyedRaven"
-    },
-    "resumeText": "Descarga mi currículum en el formato que prefieras:",
-    "resumeOptions": [
-      {
-        "format": "Currículum - Formato PDF",
-        "subText": "Formato universal para visualizar",
-        "link": "https://drive.google.com/file/d/1H2KPlF1--fLBu8SWGZSCmN4zrYDpPoAB/view?usp=sharing"
-      },
-      {
-        "format": "Currículum - Formato DOCX",
-        "subText": "Formato editable para MS Word",
-        "link": "https://docs.google.com/document/d/10ZCQkYGCi8KGmvdXbj8ckiVdFk70H9y2/edit?usp=sharing&ouid=109595031920595380639&rtpof=true&sd=true"
-      }
-    ]
+      "github": "github.com/4eyedRaven",
+      "location": "Remoto"
+    }
   },
   "videoPlayer": {
     "iframeTitle": "Reproductor de video de YouTube"
@@ -234,5 +282,15 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "labels": {
+    "portfolio": "Portafolio",
+    "selectedWork": "Trabajo Seleccionado",
+    "background": "Experiencia",
+    "contact": "Contacto",
+    "community": "Comunidad",
+    "capabilities": "Capacidades",
+    "differentiator": "diferenciador",
+    "learnMore": "Más información"
   }
 }

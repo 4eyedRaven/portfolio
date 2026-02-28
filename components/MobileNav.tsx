@@ -11,13 +11,20 @@ interface MobileNavProps {
   languageToggle: React.ReactNode;
 }
 
+const navItems = [
+  { key: "about", href: "#about" },
+  { key: "background", href: "#background" },
+  { key: "work", href: "#work" },
+  { key: "volunteer", href: "#volunteer" },
+  { key: "contact", href: "#contact" },
+];
+
 export default function MobileNav({ locale, modeToggle, languageToggle }: MobileNavProps) {
   const [open, setOpen] = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     function handlePointerDown(event: PointerEvent) {
-      // If the tap is within a Radix dropdown content, ignore it.
       if (
         event.target instanceof Element &&
         event.target.closest('[data-radix-dropdown-menu-content]')
@@ -29,36 +36,29 @@ export default function MobileNav({ locale, modeToggle, languageToggle }: Mobile
       }
     }
     document.addEventListener("pointerdown", handlePointerDown);
-    return () => {
-      document.removeEventListener("pointerdown", handlePointerDown);
-    };
+    return () => document.removeEventListener("pointerdown", handlePointerDown);
   }, []);
 
   return (
     <div ref={navRef}>
-      <Button variant="ghost" className="p-2" onClick={() => setOpen(prev => !prev)}>
+      <Button variant="ghost" className="p-2" onClick={() => setOpen((prev) => !prev)}>
         {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
       </Button>
 
       {open && (
-        <div className="fixed top-16 left-0 right-0 z-50 border-t border-b bg-background">
-          <nav className="flex flex-col items-start p-4 gap-4">
-            <Link href="#about" onClick={() => setOpen(false)} className="hover:text-foreground/80">
-              {locale.header.nav.about}
-            </Link>
-            <Link href="#background" onClick={() => setOpen(false)} className="hover:text-foreground/80">
-              {locale.header.nav.background}
-            </Link>
-            <Link href="#capabilities" onClick={() => setOpen(false)} className="hover:text-foreground/80">
-              {locale.header.nav.capabilities}
-            </Link>
-            <Link href="#volunteer" onClick={() => setOpen(false)} className="hover:text-foreground/80">
-              {locale.header.nav.volunteer}
-            </Link>
-            <Link href="#contact" onClick={() => setOpen(false)} className="hover:text-foreground/80">
-              {locale.header.nav.contact}
-            </Link>
-            <div className="w-full border-t border-border my-2"></div>
+        <div className="fixed top-16 left-0 right-0 z-50 border-t border-b border-border/40 bg-background/95 backdrop-blur-sm">
+          <nav className="flex flex-col items-start p-4 gap-3 font-body">
+            {navItems.map(({ key, href }) => (
+              <Link
+                key={key}
+                href={href}
+                onClick={() => setOpen(false)}
+                className="text-muted-foreground hover:text-foreground transition-colors py-1"
+              >
+                {locale.header.nav[key]}
+              </Link>
+            ))}
+            <div className="w-full border-t border-border/40 my-2" />
             <div className="flex items-center gap-4">
               {modeToggle}
               <div onPointerDown={(e) => e.stopPropagation()}>{languageToggle}</div>

@@ -3,40 +3,121 @@
     "title": "Josh Loughran",
     "nav": {
       "about": "حول",
-      "background": "الخلفية",
-      "capabilities": "القدرات",
+      "background": "الخبرة",
+      "work": "الأعمال",
       "volunteer": "التطوع",
       "contact": "اتصل"
     }
   },
   "background": {
-    "title": "الخلفية المهنية",
-    "subtitle": "الخبرة والتعليم اللذان شكّلا خبرتي في تصميم UX وهندسة البرمجيات"
-  },
-  "capabilities": {
-    "title": "المهارات والمشاريع",
-    "subtitle": "القدرات التقنية والتطبيقات العملية التي تُظهر قدراتي في التطوير"
+    "title": "الخبرة والتعليم",
+    "subtitle": "السجل الذي يقف وراء العمل"
   },
   "hero": {
-    "title": "خبير UX أول ومهندس برمجيات",
-    "subtitle": "دمج الذكاء الاصطناعي ونماذج اللغة والتصميم الذي يركز على المستخدم في حلول هندسية بديهية",
+    "title": "مهندس منتجات الذكاء الاصطناعي",
+    "accentWord": "AI",
+    "subtitle": "أصمم وأُوصِّل ذكاءً اصطناعياً يثق به المهندسون، من مجموعة الذكاء الاصطناعي في Designcenter NX إلى سير عمل توجيه السفن المستخدمة لدى كبار بناة السفن.",
+    "body": "ساهمت في كل إصدار رئيسي من Designcenter NX منذ NX 9، وقدت تجربة المستخدم ومتطلبات المنتج والخصوصية لـ Command Prediction وSelection Prediction وNX Design Copilot.",
     "badges": {
-      "ai": "الذكاء الاصطناعي والتعلم الآلي",
-      "ux": "تصميم UX",
-      "web": "تطوير الويب",
-      "software": "هندسة البرمجيات"
+      "ai": "هندسة منتجات الذكاء الاصطناعي",
+      "domain": "مجال بحري وصناعي",
+      "ux": "تصميم UX وتجربة التفاعل",
+      "stack": "نمذجة Full-Stack"
     },
     "buttons": {
-      "contact": "اتصل بي",
-      "experience": "عرض الخبرة"
+      "work": "مشاهدة أعمالي",
+      "contact": "تواصل معي"
     },
     "imageAlt": "Josh Loughran"
   },
+  "work": {
+    "title": "Work",
+    "subtitle": "What I've built and the domains I know deeply",
+    "featured": [
+      {
+        "id": "nx-ai-suite",
+        "title": "Designcenter NX AI Suite",
+        "subtitle": "Siemens Digital Industries Software · 2018–Present",
+        "description": "I led UX, product requirements, and privacy vision for the AI capabilities inside Designcenter NX - the CAD platform used by hundreds of thousands of engineers worldwide. Three shipped, production features across every NX release since NX 9.",
+        "subFeatures": [
+          {
+            "title": "NX Design Copilot",
+            "description": "Panel-based AI assistant inside Designcenter NX. I own end-to-end UX, author requirements, and define the privacy model. Accelerates learning, navigation, and best-practice access for engineers."
+          },
+          {
+            "title": "Command Prediction",
+            "description": "Surfaces next-best commands from user behavior, reducing click paths and cognitive load. I've overseen all enhancements since inception with a small, fast team (myself + one developer)."
+          },
+          {
+            "title": "Selection Prediction",
+            "description": "AI and shape recognition to speed repetitive selection across modeling operations. Contributed from concept to delivery; focused on multi-command selection use cases."
+          }
+        ],
+        "tags": [
+          "Designcenter NX",
+          "AI/LLM",
+          "UX Design",
+          "Privacy by Design",
+          "Product Requirements"
+        ],
+        "videoId": "lk5VmsjtOns",
+        "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg",
+        "imageAlt": "NX Design Copilot"
+      },
+      {
+        "id": "marine-routing",
+        "title": "Marine Routing & Shipbuilder Collaboration",
+        "subtitle": "Siemens Digital Industries Software · Domain Expertise",
+        "description": "I'm a subject-matter expert in marine routing workflows - the electrical and mechanical routing systems that define how ships are designed and built. I've engaged directly with major shipbuilders evaluating Siemens' marine product direction, translating deep domain knowledge into product requirements and UX decisions.",
+        "tags": [
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "Enterprise Collaboration",
+          "Domain Expertise"
+        ]
+      }
+    ],
+    "supporting": [
+      {
+        "id": "llm-qa",
+        "title": "LLM Editorial QA Pipeline",
+        "subtitle": "Internal Tool · Siemens",
+        "description": "Automated pipeline that validates user-facing strings and copy in Designcenter NX using LLMs - improving clarity, consistency, and catching issues before release. Reduced manual review overhead significantly.",
+        "tags": [
+          "LLM",
+          "Python",
+          "Internal Tooling"
+        ]
+      },
+      {
+        "id": "random-roster",
+        "title": "RandomRoster.com",
+        "subtitle": "Side Project · React / Node / Supabase / Vercel",
+        "description": "A lightweight web app for educators to randomly group students and manage class rotations. Built for my wife's classroom. Works well and has saved her dozens of hours.",
+        "tags": [
+          "React",
+          "Node",
+          "Supabase",
+          "Vercel"
+        ],
+        "link": "https://randomroster.com",
+        "linkText": "Visit RandomRoster",
+        "imageUrl": "/student-grouping-app-thumbnail.jpg",
+        "imageAlt": "RandomRoster app"
+      }
+    ],
+    "airplane": {
+      "title": "I Built Half an Airplane",
+      "description": "For a few years I was building a Hummel Ultracruiser - a Part 103 ultralight aircraft. Got about 50% done before selling the project. Not every build ships. The instinct to build things from scratch runs deep.",
+      "imageAlt": "Hummel Ultracruiser build",
+      "imageUrl": "/hummel-ultracruiser-thumbnail.jpg"
+    }
+  },
   "contactInfo": {
-    "location": "Cincinnati, OH 45245",
+    "location": "Cincinnati, OH · Remote",
     "email": "ContactJoshLoughran@gmail.com",
-    "phone": "(513) 400-5903",
-    "linkedin": "linkedin.com/in/josh-loughran/"
+    "linkedin": "linkedin.com/in/josh-loughran/",
+    "github": "github.com/4eyedRaven"
   },
   "experience": {
     "title": "الخبرة المهنية",
@@ -106,83 +187,62 @@
     "title": "المهارات التقنية",
     "categories": {
       "ai": {
-        "label": "الذكاء الاصطناعي والتعلم الآلي",
-        "skills": ["AWS Bedrock", "Azure OpenAI", "Claude Code", "Transformers", "CrewAI", "Prompt Design"]
-      },
-      "web": {
-        "label": "تطوير الويب",
-        "skills": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js"]
-      },
-      "programming": {
-        "label": "البرمجة",
-        "skills": ["Python", "C++", "MATLAB", "Visual Basic"]
-      },
-      "databases": {
-        "label": "قواعد البيانات",
-        "skills": ["SQL", "MongoDB", "Chroma", "OpenSearch", "FAISS"]
-      },
-      "cloud": {
-        "label": "السحابة وDevOps",
-        "skills": ["AWS S3", "Docker", "Git", "CI/CD"]
-      },
-      "cad": {
-        "label": "CAD والمحاكاة",
-        "skills": ["Siemens NX", "Solidworks", "ANSYS", "CATIA", "AutoCAD"]
+        "label": "الذكاء الاصطناعي وLLMs",
+        "skills": [
+          "Azure OpenAI",
+          "AWS Bedrock",
+          "Claude Code",
+          "Archon",
+          "ChromaDB",
+          "RAG",
+          "Prompt Design"
+        ]
       },
       "ux": {
-        "label": "أدوات UI/UX",
-        "skills": ["Figma", "Sketch", "Illustrator", "Lunacy"]
+        "label": "التصميم وتجربة المستخدم",
+        "skills": [
+          "Figma",
+          "Interaction Design",
+          "Usability Testing",
+          "Privacy-by-Design",
+          "Sketch",
+          "Lunacy"
+        ]
+      },
+      "dev": {
+        "label": "الهندسة والتطوير",
+        "skills": [
+          "Python",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "Supabase",
+          "Vercel",
+          "Docker",
+          "Git"
+        ]
+      },
+      "domain": {
+        "label": "خبرة المجال",
+        "skills": [
+          "Designcenter NX",
+          "Teamcenter",
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "C++"
+        ]
       }
     }
   },
-  "projects": {
-    "title": "المشاريع والمساهمات",
-    "projectsList": [
-      {
-        "title": "Random Roster",
-        "description": "تطبيق ويب مطور باستخدام React و Node.js يساعد المعلمين في إدارة الفصول الدراسية وتوليد قوائم عشوائية متوازنة للطلاب.",
-        "category": "تطبيق ويب",
-        "buttonText": "زيارة Random Roster",
-        "imageAlt": "Random Roster",
-        "imageUrl": "/student-grouping-app-thumbnail.jpg"
-      },
-      {
-        "title": "مساهمات Siemens NX",
-        "description": "مشاريع مهنية",
-        "subProjects": [
-          {
-            "title": "اختيار الوجوه والحواف المماثلة",
-            "description": "استخدام التعرف الهندسي في NX للعثور بسرعة على الوجوه أو الحواف ذات الخصائص المماثلة (مثل مستوية أو أسطوانية) وتجميعها لتوفير الوقت في مهام الاختيار المتكررة.",
-            "linkText": "اقرأ المزيد في مدونة NX Tips & Tricks",
-            "imageAlt": "اختيار الوجوه والحواف المماثلة",
-            "imageUrl": "/nx-select-similar-faces-thumbnail.png"
-          },
-          {
-            "title": "اختيار المكونات المماثلة",
-            "description": "استخدام أدوات الاختيار في NX لتجميع المكونات المماثلة تلقائيًا في التجميعات الكبيرة لتحرير فعال.",
-            "imageAlt": "اختيار المكونات المماثلة",
-            "videoId": "1ka_uD8LM80",
-            "thumbnailUrl": "https://img.youtube.com/vi/1ka_uD8LM80/hqdefault.jpg"
-          },
-          {
-            "title": "دردشة NX X Copilot",
-            "description": "تجربة دعم التصميم المعتمد على الذكاء الاصطناعي مع رؤى فورية ومساعدة سياقية مباشرة داخل NX.",
-            "imageAlt": "دردشة NX X Copilot",
-            "videoId": "lk5VmsjtOns",
-            "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg"
-          }
-        ]
-      }
-    ]
-  },
   "volunteer": {
-    "title": "العمل التطوعي والقيادة",
+    "title": "التطوع والمجتمع",
     "roles": [
       {
         "title": "سفير STEM",
         "organization": "Siemens",
         "description": "قيادة برامج وتقنيات التوعية STEM.",
-        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg"
+        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg",
+        "linkText": ""
       },
       {
         "title": "المؤسس المشارك، دروع الوجوه المطبوعة ثلاثية الأبعاد",
@@ -196,33 +256,21 @@
         "title": "مهندس",
         "organization": "Engineers Without Borders",
         "description": "تصميم أنظمة توزيع المياه لمجتمع في تنزانيا.",
-        "imageUrl": "/ewb-logo.svg"
+        "imageUrl": "/ewb-logo.svg",
+        "linkText": ""
       }
-    ]
+    ],
+    "tagline": "الهندسة ليست مجرد وظيفة. إنها مسؤولية."
   },
   "contact": {
-    "title": "اتصل",
-    "contactInfoTitle": "معلومات الاتصال",
-    "downloadResumeTitle": "تنزيل السيرة الذاتية",
+    "title": "تواصل معي",
+    "tagline": "هل تريد التعاون أو مجرد الحديث عن التقنية؟ أنا دائماً منفتح على محادثات مثيرة للاهتمام.",
     "contactDetails": {
       "email": "ContactJoshLoughran@gmail.com",
-      "phone": "(513) 400-5903",
       "linkedin": "linkedin.com/in/josh-loughran/",
-      "github": "github.com/4eyedRaven"
-    },
-    "resumeText": "قم بتنزيل سيرتك الذاتية بالصيغة التي تفضلها:",
-    "resumeOptions": [
-      {
-        "format": "السيرة الذاتية - صيغة PDF",
-        "subText": "صيغة عامة للعرض",
-        "link": "https://drive.google.com/file/d/1H2KPlF1--fLBu8SWGZSCmN4zrYDpPoAB/view?usp=sharing"
-      },
-      {
-        "format": "السيرة الذاتية - صيغة DOCX",
-        "subText": "صيغة قابلة للتعديل لـ MS Word",
-        "link": "https://docs.google.com/document/d/10ZCQkYGCi8KGmvdXbj8ckiVdFk70H9y2/edit?usp=sharing&ouid=109595031920595380639&rtpof=true&sd=true"
-      }
-    ]
+      "github": "github.com/4eyedRaven",
+      "location": "عن بُعد"
+    }
   },
   "videoPlayer": {
     "iframeTitle": "مشغل فيديو YouTube"
@@ -230,9 +278,19 @@
   "footer": {
     "rights": "© {year} Josh Loughran. جميع الحقوق محفوظة.",
     "social": {
-      "email": "البريد الإلكتروني",
+      "email": "Email",
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "labels": {
+    "portfolio": "ملف الأعمال",
+    "selectedWork": "أعمال مختارة",
+    "background": "الخلفية",
+    "contact": "التواصل",
+    "community": "المجتمع",
+    "capabilities": "الكفاءات",
+    "differentiator": "عامل تمييز",
+    "learnMore": "اعرف المزيد"
   }
 }

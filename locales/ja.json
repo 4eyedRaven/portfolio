@@ -4,39 +4,120 @@
     "nav": {
       "about": "概要",
       "background": "経歴",
-      "capabilities": "能力",
+      "work": "仕事",
       "volunteer": "ボランティア",
       "contact": "連絡先"
     }
   },
   "background": {
-    "title": "职業経歴",
-    "subtitle": "UXデザインとソフトウェアエンジニアリングにおける専門知識を形成した経験と教育"
-  },
-  "capabilities": {
-    "title": "スキルとプロジェクト",
-    "subtitle": "開発能力を実証する技術能力と実用的なアプリケーション"
+    "title": "経験と学歴",
+    "subtitle": "仕事の背景にある実績"
   },
   "hero": {
-    "title": "シニアUXエキスパート＆ソフトウェアエンジニア",
-    "subtitle": "AI、LLM、ユーザー中心のデザインを直感的なエンジニアリングソリューションに統合",
+    "title": "AIプロダクトエンジニア",
+    "accentWord": "AI",
+    "subtitle": "Designcenter NXのAIスイートから大手造船所が使用する船舶ルーティングワークフローまで、エンジニアが信頼するAIを設計・提供しています。",
+    "body": "NX 9以降のすべての主要なDesigncenter NXリリースに貢献し、Command Prediction、Selection Prediction、NX Design CopilotのUX、製品要件、プライバシーを主導してきました。",
     "badges": {
-      "ai": "AI＆機械学習",
-      "ux": "UXデザイン",
-      "web": "ウェブ開発",
-      "software": "ソフトウェアエンジニアリング"
+      "ai": "AIプロダクトエンジニアリング",
+      "domain": "船舶・産業ドメイン",
+      "ux": "UX・インタラクションデザイン",
+      "stack": "フルスタックプロトタイピング"
     },
     "buttons": {
-      "contact": "お問い合わせ",
-      "experience": "経歴を見る"
+      "work": "仕事を見る",
+      "contact": "お問い合わせ"
     },
     "imageAlt": "Josh Loughran"
   },
+  "work": {
+    "title": "Work",
+    "subtitle": "What I've built and the domains I know deeply",
+    "featured": [
+      {
+        "id": "nx-ai-suite",
+        "title": "Designcenter NX AI Suite",
+        "subtitle": "Siemens Digital Industries Software · 2018–Present",
+        "description": "I led UX, product requirements, and privacy vision for the AI capabilities inside Designcenter NX - the CAD platform used by hundreds of thousands of engineers worldwide. Three shipped, production features across every NX release since NX 9.",
+        "subFeatures": [
+          {
+            "title": "NX Design Copilot",
+            "description": "Panel-based AI assistant inside Designcenter NX. I own end-to-end UX, author requirements, and define the privacy model. Accelerates learning, navigation, and best-practice access for engineers."
+          },
+          {
+            "title": "Command Prediction",
+            "description": "Surfaces next-best commands from user behavior, reducing click paths and cognitive load. I've overseen all enhancements since inception with a small, fast team (myself + one developer)."
+          },
+          {
+            "title": "Selection Prediction",
+            "description": "AI and shape recognition to speed repetitive selection across modeling operations. Contributed from concept to delivery; focused on multi-command selection use cases."
+          }
+        ],
+        "tags": [
+          "Designcenter NX",
+          "AI/LLM",
+          "UX Design",
+          "Privacy by Design",
+          "Product Requirements"
+        ],
+        "videoId": "lk5VmsjtOns",
+        "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg",
+        "imageAlt": "NX Design Copilot"
+      },
+      {
+        "id": "marine-routing",
+        "title": "Marine Routing & Shipbuilder Collaboration",
+        "subtitle": "Siemens Digital Industries Software · Domain Expertise",
+        "description": "I'm a subject-matter expert in marine routing workflows - the electrical and mechanical routing systems that define how ships are designed and built. I've engaged directly with major shipbuilders evaluating Siemens' marine product direction, translating deep domain knowledge into product requirements and UX decisions.",
+        "tags": [
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "Enterprise Collaboration",
+          "Domain Expertise"
+        ]
+      }
+    ],
+    "supporting": [
+      {
+        "id": "llm-qa",
+        "title": "LLM Editorial QA Pipeline",
+        "subtitle": "Internal Tool · Siemens",
+        "description": "Automated pipeline that validates user-facing strings and copy in Designcenter NX using LLMs - improving clarity, consistency, and catching issues before release. Reduced manual review overhead significantly.",
+        "tags": [
+          "LLM",
+          "Python",
+          "Internal Tooling"
+        ]
+      },
+      {
+        "id": "random-roster",
+        "title": "RandomRoster.com",
+        "subtitle": "Side Project · React / Node / Supabase / Vercel",
+        "description": "A lightweight web app for educators to randomly group students and manage class rotations. Built for my wife's classroom. Works well and has saved her dozens of hours.",
+        "tags": [
+          "React",
+          "Node",
+          "Supabase",
+          "Vercel"
+        ],
+        "link": "https://randomroster.com",
+        "linkText": "Visit RandomRoster",
+        "imageUrl": "/student-grouping-app-thumbnail.jpg",
+        "imageAlt": "RandomRoster app"
+      }
+    ],
+    "airplane": {
+      "title": "I Built Half an Airplane",
+      "description": "For a few years I was building a Hummel Ultracruiser - a Part 103 ultralight aircraft. Got about 50% done before selling the project. Not every build ships. The instinct to build things from scratch runs deep.",
+      "imageAlt": "Hummel Ultracruiser build",
+      "imageUrl": "/hummel-ultracruiser-thumbnail.jpg"
+    }
+  },
   "contactInfo": {
-    "location": "Cincinnati, OH 45245",
+    "location": "Cincinnati, OH · Remote",
     "email": "ContactJoshLoughran@gmail.com",
-    "phone": "(513) 400-5903",
-    "linkedin": "linkedin.com/in/josh-loughran/"
+    "linkedin": "linkedin.com/in/josh-loughran/",
+    "github": "github.com/4eyedRaven"
   },
   "experience": {
     "title": "職務経験",
@@ -106,83 +187,62 @@
     "title": "技術スキル",
     "categories": {
       "ai": {
-        "label": "AI＆機械学習",
-        "skills": ["AWS Bedrock", "Azure OpenAI", "Claude Code", "Transformers", "CrewAI", "Prompt Design"]
-      },
-      "web": {
-        "label": "ウェブ開発",
-        "skills": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js"]
-      },
-      "programming": {
-        "label": "プログラミング",
-        "skills": ["Python", "C++", "MATLAB", "Visual Basic"]
-      },
-      "databases": {
-        "label": "データベース",
-        "skills": ["SQL", "MongoDB", "Chroma", "OpenSearch", "FAISS"]
-      },
-      "cloud": {
-        "label": "クラウド＆DevOps",
-        "skills": ["AWS S3", "Docker", "Git", "CI/CD"]
-      },
-      "cad": {
-        "label": "CAD＆シミュレーション",
-        "skills": ["Siemens NX", "Solidworks", "ANSYS", "CATIA", "AutoCAD"]
+        "label": "AIとLLMs",
+        "skills": [
+          "Azure OpenAI",
+          "AWS Bedrock",
+          "Claude Code",
+          "Archon",
+          "ChromaDB",
+          "RAG",
+          "Prompt Design"
+        ]
       },
       "ux": {
-        "label": "UI/UXツール",
-        "skills": ["Figma", "Sketch", "Illustrator", "Lunacy"]
+        "label": "デザインとUX",
+        "skills": [
+          "Figma",
+          "Interaction Design",
+          "Usability Testing",
+          "Privacy-by-Design",
+          "Sketch",
+          "Lunacy"
+        ]
+      },
+      "dev": {
+        "label": "エンジニアリングと開発",
+        "skills": [
+          "Python",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "Supabase",
+          "Vercel",
+          "Docker",
+          "Git"
+        ]
+      },
+      "domain": {
+        "label": "ドメイン専門知識",
+        "skills": [
+          "Designcenter NX",
+          "Teamcenter",
+          "Marine Routing",
+          "Electrical/Mechanical Routing",
+          "C++"
+        ]
       }
     }
   },
-  "projects": {
-    "title": "プロジェクト＆貢献",
-    "projectsList": [
-      {
-        "title": "Random Roster",
-        "description": "ReactとNode.jsを使用して開発されたウェブアプリケーションで、教育者がクラスを管理し、バランスの取れたランダムな学生グループを生成できるようにする。",
-        "category": "ウェブアプリケーション",
-        "buttonText": "Random Roster を訪問",
-        "imageAlt": "Random Roster",
-        "imageUrl": "/student-grouping-app-thumbnail.jpg"
-      },
-      {
-        "title": "Siemens NXへの貢献",
-        "description": "プロフェッショナルプロジェクト",
-        "subProjects": [
-          {
-            "title": "類似する面とエッジの選択",
-            "description": "NXのジオメトリ認識機能を利用して、平面や円筒形などの類似特性を持つ面やエッジを迅速に見つけ、グループ化することで、繰り返しの選択作業を削減する。",
-            "linkText": "NX Tips & Tricksブログで詳細を読む",
-            "imageAlt": "類似する面とエッジの選択",
-            "imageUrl": "/nx-select-similar-faces-thumbnail.png"
-          },
-          {
-            "title": "類似するコンポーネントの選択",
-            "description": "NXの選択ツールを使用して、大規模アセンブリ内の類似コンポーネントを自動でグループ化し、効率的な編集を実現する。",
-            "imageAlt": "類似するコンポーネントの選択",
-            "videoId": "1ka_uD8LM80",
-            "thumbnailUrl": "https://img.youtube.com/vi/1ka_uD8LM80/hqdefault.jpg"
-          },
-          {
-            "title": "NX X Copilotチャット",
-            "description": "NX内でリアルタイムの洞察と文脈に応じた支援を提供するAI搭載のデザインアシスタンスを体験する。",
-            "imageAlt": "NX X Copilotチャット",
-            "videoId": "lk5VmsjtOns",
-            "thumbnailUrl": "https://img.youtube.com/vi/lk5VmsjtOns/hqdefault.jpg"
-          }
-        ]
-      }
-    ]
-  },
   "volunteer": {
-    "title": "ボランティア＆リーダーシップ",
+    "title": "ボランティアとコミュニティ",
     "roles": [
       {
         "title": "STEMアンバサダー",
         "organization": "Siemens",
         "description": "STEM普及プログラムと技術の指導を担当",
-        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg"
+        "imageUrl": "https://i.imgur.com/7fQ9Brv.jpeg",
+        "linkText": ""
       },
       {
         "title": "共同創業者、3Dプリントフェイスシールド",
@@ -196,33 +256,21 @@
         "title": "エンジニア",
         "organization": "Engineers Without Borders",
         "description": "タンザニアのコミュニティ向けに給水システムを設計",
-        "imageUrl": "/ewb-logo.svg"
+        "imageUrl": "/ewb-logo.svg",
+        "linkText": ""
       }
-    ]
+    ],
+    "tagline": "エンジニアリングは単なる仕事ではなく、責任です。"
   },
   "contact": {
     "title": "お問い合わせ",
-    "contactInfoTitle": "連絡先情報",
-    "downloadResumeTitle": "履歴書をダウンロード",
+    "tagline": "一緒に仕事をしたいですか、または技術について話しませんか？いつでも興味深い会話を歓迎します。",
     "contactDetails": {
       "email": "ContactJoshLoughran@gmail.com",
-      "phone": "(513) 400-5903",
       "linkedin": "linkedin.com/in/josh-loughran/",
-      "github": "github.com/4eyedRaven"
-    },
-    "resumeText": "お好みの形式で履歴書をダウンロードしてください：",
-    "resumeOptions": [
-      {
-        "format": "履歴書 - PDF形式",
-        "subText": "閲覧用汎用フォーマット",
-        "link": "https://drive.google.com/file/d/1H2KPlF1--fLBu8SWGZSCmN4zrYDpPoAB/view?usp=sharing"
-      },
-      {
-        "format": "履歴書 - DOCX形式",
-        "subText": "MS Word用編集可能フォーマット",
-        "link": "https://docs.google.com/document/d/10ZCQkYGCi8KGmvdXbj8ckiVdFk70H9y2/edit?usp=sharing&ouid=109595031920595380639&rtpof=true&sd=true"
-      }
-    ]
+      "github": "github.com/4eyedRaven",
+      "location": "リモート"
+    }
   },
   "videoPlayer": {
     "iframeTitle": "YouTubeビデオプレーヤー"
@@ -230,9 +278,19 @@
   "footer": {
     "rights": "© {year} Josh Loughran. 全著作権所有.",
     "social": {
-      "email": "メール",
+      "email": "Email",
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "labels": {
+    "portfolio": "ポートフォリオ",
+    "selectedWork": "選定プロジェクト",
+    "background": "経歴",
+    "contact": "お問い合わせ",
+    "community": "コミュニティ",
+    "capabilities": "スキル",
+    "differentiator": "差別化要因",
+    "learnMore": "詳細を見る"
   }
 }

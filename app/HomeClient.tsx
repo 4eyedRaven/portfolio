@@ -4,7 +4,8 @@ import { useState } from "react";
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import BackgroundSection from "@/components/BackgroundSection";
-import CapabilitiesSection from "@/components/CapabilitiesSection";
+import WorkSection from "@/components/WorkSection";
+import SkillsSection from "@/components/SkillsSection";
 import VolunteerSection from "@/components/VolunteerSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
@@ -17,29 +18,48 @@ export default function HomeClient({ initialLang }: { initialLang: string }) {
   return (
     <div className="min-h-screen bg-background">
       <Header locale={locale} lang={lang} setLang={setLang} />
-      <main className="space-y-0">
-        <section className="py-12 md:py-20">
-          <div className="container max-w-6xl mx-auto">
-            <HeroSection locale={locale} />
-          </div>
+      <main>
+        {/* Hero — full viewport */}
+        <div className="container max-w-5xl mx-auto px-4">
+          <HeroSection locale={locale} />
+        </div>
+
+        {/* Section divider */}
+        <div className="w-full h-px" style={{ backgroundColor: "var(--amber-border)" }} />
+
+        {/* Work */}
+        <section className="py-20 md:py-28">
+          <WorkSection locale={locale} />
         </section>
-        
-        <section className="bg-muted/30 py-16 md:py-24">
+
+        <div className="w-full h-px" style={{ backgroundColor: "var(--amber-border)" }} />
+
+        {/* Experience & Education */}
+        <section className="py-20 md:py-28 bg-muted/20">
           <BackgroundSection locale={locale} />
         </section>
-        
-        <section className="py-16 md:py-24">
-          <CapabilitiesSection locale={locale} />
+
+        <div className="w-full h-px" style={{ backgroundColor: "var(--amber-border)" }} />
+
+        {/* Skills */}
+        <section className="py-20 md:py-28">
+          <SkillsSection locale={locale} />
         </section>
-        
-        <section className="bg-muted/20 py-16 md:py-24">
-          <div className="container max-w-6xl mx-auto">
+
+        <div className="w-full h-px" style={{ backgroundColor: "var(--amber-border)" }} />
+
+        {/* Volunteer */}
+        <section className="py-20 md:py-28 bg-muted/20">
+          <div className="container max-w-5xl mx-auto">
             <VolunteerSection locale={locale} />
           </div>
         </section>
-        
-        <section className="py-16 md:py-24 border-t border-border/40">
-          <div className="container max-w-6xl mx-auto">
+
+        <div className="w-full h-px" style={{ backgroundColor: "var(--amber-border)" }} />
+
+        {/* Contact */}
+        <section className="py-20 md:py-28">
+          <div className="container max-w-5xl mx-auto">
             <ContactSection locale={locale} />
           </div>
         </section>

@@ -14,10 +14,10 @@ export default function VideoPlayer({ videoId, thumbnailUrl, alt, locale }: Vide
   const [playing, setPlaying] = useState(false);
 
   return (
-    <div className="relative w-full aspect-video">
+    <div className="absolute inset-0 w-full h-full">
       {playing ? (
         <iframe
-          className="w-full h-full rounded"
+          className="w-full h-full"
           src={`https://www.youtube.com/embed/${videoId}?autoplay=1`}
           title={locale.videoPlayer.iframeTitle}
           frameBorder="0"
@@ -25,16 +25,16 @@ export default function VideoPlayer({ videoId, thumbnailUrl, alt, locale }: Vide
           allowFullScreen
         />
       ) : (
-        <div className="relative w-full h-full cursor-pointer" onClick={() => setPlaying(true)}>
-          <Image src={thumbnailUrl} alt={alt} fill className="object-cover rounded" />
-          {/* Play Icon Overlay */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="flex items-center justify-center w-20 h-20 bg-white/80 rounded-full">
+        <div className="relative w-full h-full cursor-pointer group" onClick={() => setPlaying(true)}>
+          <Image src={thumbnailUrl} alt={alt} fill className="object-cover" />
+          <div className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/30 transition-colors">
+            <div className="flex items-center justify-center w-16 h-16 rounded-full transition-transform group-hover:scale-110"
+              style={{ backgroundColor: "var(--amber-bg)" }}>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-10 w-10 text-black"
+                className="h-7 w-7"
                 viewBox="0 0 24 24"
-                fill="currentColor"
+                fill="#1a1a1a"
               >
                 <path d="M3 22v-20l18 10-18 10z" />
               </svg>
